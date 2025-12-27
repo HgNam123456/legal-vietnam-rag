@@ -1,0 +1,29 @@
+# Web App Backend Requirements
+
+# FastAPI
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Pydantic
+pydantic>=2.0.0
+
+# File Processing
+pymupdf>=1.23.0
+python-docx>=1.0.0
+
+# Vector DB
+qdrant-client>=1.7.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# LLM
+ollama>=0.1.0
+
+# Vietnamese NLP
+pyvi>=0.1.1
+
+# Utils
+python-dotenv>=1.0.0

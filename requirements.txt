@@ -1,0 +1,25 @@
+chromadb
+sentence-transformers
+pypdf
+streamlit
+google-genai
+python-dotenv
+pytest
+ollama
+torch
+
+# Modern Chat UI Libraries
+chainlit>=1.0.0
+gradio>=4.0.0
+
+# Advanced RAG Dependencies
+rank-bm25>=0.2.2        # BM25 sparse search fallback
+nltk>=3.8               # Tokenization for BM25
+
+# Vietnamese Legal LLM (Qwen3-4B) - HuggingFace Transformers
+transformers>=4.40.0    # For loading Qwen3 model
+accelerate>=0.27.0      # For efficient model loading
+bitsandbytes>=0.42.0    # For 4-bit/8-bit quantization (save VRAM)
+
+# Vietnamese Word Segmentation (required for DEk21_hcmute_embedding)
+pyvi>=0.1.1             # Vietnamese tokenizer (ViTokenizer)
